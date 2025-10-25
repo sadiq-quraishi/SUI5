@@ -1,0 +1,9 @@
+<mvc:View controllerName="com.demo.b70sapui5.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <content>
+    <Button text="This is sample button"></Button>
+     </content>
+    </Page>
+</mvc:View> 
